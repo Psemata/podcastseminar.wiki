@@ -1,8 +1,7 @@
-## Shazam
+## Shazam
 
-### Research planning
+### Research planning
 
-### Usage Patterns
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How often and in what situations do you find yourself using Shazam? Is it mainly in social settings, alone, or in public spaces? | Usage Frequency | Context | | |
