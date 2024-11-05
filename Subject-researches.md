@@ -1,6 +1,7 @@
 ## Subject researches
 
 ### Interesting subject that I delved in
+
 - Digital/facial recognition algorithm for security ; AndroidOS
 - Fitness algorithm - MyFitnessPal (steps count, calories burned/consumed, exercises performed) - calories tracking
   - https://repository.lboro.ac.uk/articles/thesis/Mundane_self-tracking_calorie_counting_practices_with_MyFitnessPal/9480818?file=17105975
@@ -17,4 +18,6 @@
   - https://link.springer.com/chapter/10.1007/978-1-84882-765-3_18
 - Food app algorithms - JustEat.ch
 
-### The subject I chose
+### The subject I chose - Shazam
+
+The algorithm I chose to study for the podcast is Shazam ; more particularly, Shazam, its uses, its context and its perception.
