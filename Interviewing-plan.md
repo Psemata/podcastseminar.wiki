@@ -58,3 +58,6 @@
 | Do you think Shazam helps preserve cultural knowledge of music or contributes to changing it? | Cultural Preservation | Cultural Impact | | |
 | Do you view Shazam as a temporary trend or a cultural tool with lasting importance? Why? | Trend vs. Legacy | Cultural Impact | | |
 | How powerful do you believe Shazam is? Do you see it as a “neutral” tool, or do you think it might have its own influence over music trends? | Power and Influence | Cultural Impact | | |
+
+### Sampling
+The people I'd like to interview are everyday people, it could be anyone from family to people met in the street. These days, everyone uses Shazam to find the music they heard on the radio or in a specific context like a party ; it is easy to find concerned people.
