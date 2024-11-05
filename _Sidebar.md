@@ -1,2 +1,2 @@
 - [Home](https://github.com/Psemata/podcastseminar/wiki)
-- Subject Research
+- [Subject Researches](https://github.com/Psemata/podcastseminar/wiki/Subject-researches)
