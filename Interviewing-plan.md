@@ -2,6 +2,7 @@
 
 ### Research planning
 
+#### Usage pattern
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How often and in what situations do you find yourself using Shazam? Is it mainly in social settings, alone, or in public spaces? | Usage Frequency | Context | | |
@@ -9,7 +10,7 @@
 | Why do people use Shazam? Describe the last time they did it. | Usage Motivation | Context | | |
 | Do people consider any alternatives (e.g., asking friends, searching lyrics) before using Shazam? Why or why not? | Alternative Consideration | Context | | |
 
-### User Perception and Experience
+#### User Perception and Experience
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How do people perceive Shazam? | Perception | Experience | | |
@@ -19,7 +20,7 @@
 | How do you feel when Shazam identifies a song quickly versus when it fails? Does it impact your perception of the app? | Success/Failure Perception | Experience | | |
 | How would you describe the role Shazam plays in your life? Do you think it’s essential, a nice-to-have, or just a novelty? | Role Perception | Experience | | |
 
-### Algorithm Awareness and Bias
+#### Algorithm Awareness and Bias
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | Are you aware of how Shazam’s algorithm works? Do you think knowing more would affect how you use it? | Algorithm Awareness | Functionality | | |
@@ -27,14 +28,14 @@
 | Do you think Shazam’s algorithm might reflect any biases (e.g., genre, language)? How would this affect users? | Algorithm Bias | Functionality | | |
 | Do you believe Shazam may be biased toward popular music or certain genres? How do you feel about that possibility? | Popularity Bias | Functionality | | |
 
-### Data Collection and Privacy
+#### Data Collection and Privacy
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How much do you think Shazam collects data on your listening habits? Does this concern you? | Data Collection | Privacy | | |
 | How do you feel about Shazam sharing data with artists, companies, or record labels? Do you think it changes what music becomes popular? | Data Sharing | Privacy | | |
 | Do you believe Shazam operates neutrally for users, or do you suspect it has commercial motives in the way it functions? | Neutrality vs. Commercial Influence | Privacy | | |
 
-### Influence on Music Discovery and Memory
+#### Influence on Music Discovery and Memory
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | Has Shazam introduced you to new artists or genres? How does it impact your music discovery process? | Discovery Impact | Influence | | |
@@ -43,14 +44,14 @@
 | Do you view Shazam as a kind of memory aid or extension of your musical memory? If so, does this affect your connection to music? | Memory Aid | Influence | | |
 | When Shazam identifies a song, do you feel more connected to that song or artist? How much of your music library has been influenced by Shazam’s discoveries? | Connection to Music | Influence | | |
 
-### Feedback and Improvement
+#### Feedback and Improvement
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How reliable do you find Shazam in identifying music accurately? Do you ever question the accuracy of its results? | Reliability | Improvement | | |
 | Would you like to have a way to give feedback on its accuracy or report misidentifications? | Feedback Mechanism | Improvement | | |
 | Would you be interested in Shazam recommending similar songs after identifying one, similar to streaming services? | Recommendation Feature | Improvement | | |
 
-### Future and Cultural Impact
+#### Future and Cultural Impact
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | What role do you think music identification apps like Shazam will play in the future? Do you think there could be more features or changes? | Future Role | Cultural Impact | | |
