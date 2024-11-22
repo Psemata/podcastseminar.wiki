@@ -1,5 +1,9 @@
 ## Shazam
 
+### Topic
+
+The topic I have chosen is the music recognition app, Shazam. Widely popular, this app enables users to identify and discover the names of songs they are listening to. It serves various purposes, such as curating personal playlists, enhancing gameplay experiences, or simply expanding one's musical knowledge and cultural appreciation.
+
 ### Research planning
 
 #### Usage pattern
