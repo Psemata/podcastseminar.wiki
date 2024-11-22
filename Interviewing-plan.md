@@ -8,6 +8,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 
 #### Usage pattern
 
+##### Details
+
+This subject focus around how the users use Shazam, how often, what context and why.
+
+##### Example of questions
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How often and in what situations do you find yourself using Shazam? Is it mainly in social settings, alone, or in public spaces? | Usage Frequency | Context | | |
@@ -16,6 +22,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 | Do people consider any alternatives (e.g., asking friends, searching lyrics) before using Shazam? Why or why not? | Alternative Consideration | Context | | |
 
 #### User Perception and Experience
+
+##### Details
+
+This subject focus around how Shazam is perceived by the users, how they perceive it's success rate or simply how they appreciate the application.
+
+##### Example of questions
 
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
@@ -28,6 +40,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 
 #### Algorithm Awareness and Bias
 
+##### Details
+
+This subject focus around how Shazam algorithm works and how the users perceive it.
+
+##### Example of questions
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | Are you aware of how Shazam’s algorithm works? Do you think knowing more would affect how you use it? | Algorithm Awareness | Functionality | | |
@@ -37,6 +55,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 
 #### Data Collection and Privacy
 
+##### Details
+
+This subject focus around the data collection aspect of the app.
+
+##### Example of questions
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How much do you think Shazam collects data on your listening habits? Does this concern you? | Data Collection | Privacy | | |
@@ -44,6 +68,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 | Do you believe Shazam operates neutrally for users, or do you suspect it has commercial motives in the way it functions? | Neutrality vs. Commercial Influence | Privacy | | |
 
 #### Influence on Music Discovery and Memory
+
+##### Details
+
+This subject focus around the influence on the music world the app has and the memory of the users.
+
+##### Example of questions
 
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
@@ -55,6 +85,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 
 #### Feedback and Improvement
 
+##### Details
+
+This subject focus around the features of Shazam and the feedback from the users.
+
+##### Example of questions
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How reliable do you find Shazam in identifying music accurately? Do you ever question the accuracy of its results? | Reliability | Improvement | | |
@@ -62,6 +98,12 @@ The topic I have chosen is the music recognition app, Shazam. Widely popular, th
 | Would you be interested in Shazam recommending similar songs after identifying one, similar to streaming services? | Recommendation Feature | Improvement | | |
 
 #### Future and Cultural Impact
+
+##### Details
+
+This subject focus around the impact of Shazam.
+
+##### Example of questions
 
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
