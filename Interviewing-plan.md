@@ -3,6 +3,7 @@
 ### Research planning
 
 #### Usage pattern
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How often and in what situations do you find yourself using Shazam? Is it mainly in social settings, alone, or in public spaces? | Usage Frequency | Context | | |
@@ -11,6 +12,7 @@
 | Do people consider any alternatives (e.g., asking friends, searching lyrics) before using Shazam? Why or why not? | Alternative Consideration | Context | | |
 
 #### User Perception and Experience
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How do people perceive Shazam? | Perception | Experience | | |
@@ -21,6 +23,7 @@
 | How would you describe the role Shazam plays in your life? Do you think it’s essential, a nice-to-have, or just a novelty? | Role Perception | Experience | | |
 
 #### Algorithm Awareness and Bias
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | Are you aware of how Shazam’s algorithm works? Do you think knowing more would affect how you use it? | Algorithm Awareness | Functionality | | |
@@ -29,6 +32,7 @@
 | Do you believe Shazam may be biased toward popular music or certain genres? How do you feel about that possibility? | Popularity Bias | Functionality | | |
 
 #### Data Collection and Privacy
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How much do you think Shazam collects data on your listening habits? Does this concern you? | Data Collection | Privacy | | |
@@ -36,6 +40,7 @@
 | Do you believe Shazam operates neutrally for users, or do you suspect it has commercial motives in the way it functions? | Neutrality vs. Commercial Influence | Privacy | | |
 
 #### Influence on Music Discovery and Memory
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | Has Shazam introduced you to new artists or genres? How does it impact your music discovery process? | Discovery Impact | Influence | | |
@@ -45,6 +50,7 @@
 | When Shazam identifies a song, do you feel more connected to that song or artist? How much of your music library has been influenced by Shazam’s discoveries? | Connection to Music | Influence | | |
 
 #### Feedback and Improvement
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | How reliable do you find Shazam in identifying music accurately? Do you ever question the accuracy of its results? | Reliability | Improvement | | |
@@ -52,6 +58,7 @@
 | Would you be interested in Shazam recommending similar songs after identifying one, similar to streaming services? | Recommendation Feature | Improvement | | |
 
 #### Future and Cultural Impact
+
 | What do I want to know | Type | Category | Why do I need to know this ? | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- | ------- |
 | What role do you think music identification apps like Shazam will play in the future? Do you think there could be more features or changes? | Future Role | Cultural Impact | | |
@@ -60,4 +67,5 @@
 | How powerful do you believe Shazam is? Do you see it as a “neutral” tool, or do you think it might have its own influence over music trends? | Power and Influence | Cultural Impact | | |
 
 ### Sampling
+
 The people I'd like to interview are everyday people, it could be anyone from family to people met in the street. These days, everyone uses Shazam to find the music they heard on the radio or in a specific context like a party ; it is easy to find concerned people.
