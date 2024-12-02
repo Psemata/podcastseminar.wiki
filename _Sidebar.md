@@ -1,3 +1,4 @@
 - [Home](https://github.com/Psemata/podcastseminar/wiki)
 - [Subject Researches](https://github.com/Psemata/podcastseminar/wiki/Subject-researches)
 - [Interviewing Plan](https://github.com/Psemata/podcastseminar/wiki/Interviewing-plan)
+- [Podcast Production](https://github.com/Psemata/podcastseminar/wiki/Podcast-Production)
