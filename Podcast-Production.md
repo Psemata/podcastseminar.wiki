@@ -1,6 +1,4 @@
-## Content
-
-### Time table 1
+## Time table
 
 | Time code | Sequence Name | Content | Type of Content |
 | -------- | ------- |  ------- |  ------- |
@@ -14,3 +12,9 @@
 | 04:25 - 5:43 | Chapter 3 - Shazam's influence - Content | My voice and informers' voices | Audio recording |
 | 05:43 - 6:21 | Conclusion | My voice | Audio recording |
 | 06:21 - 6:35 | Ending | Sound opening | Audio jingle |
+
+## Content
+
+### Introduction
+
+### Ending
