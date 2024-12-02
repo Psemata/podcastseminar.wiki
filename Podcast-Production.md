@@ -17,6 +17,8 @@
 
 ### Introduction
 
+Hello ! My name is Bruno Costa and I am here to conduct this podcast on Shazam and its algorithm.
+
 ### Conclusion
 
 After conducting these interviews, I can tell that some people use Shazam without much care.
