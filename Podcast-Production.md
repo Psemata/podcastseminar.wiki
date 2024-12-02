@@ -17,5 +17,6 @@
 
 ### Introduction
 
-### Ending
+### Conclusion
 
+After conducting these interviews, I can tell that some people use Shazam without much care.
