@@ -9,7 +9,8 @@
 | 00:56 - 01:10 | Chapter 1 - Usage pattern & App perception - Intro | My voice | Audio recording |
 | 01:10 - 2:30 | Chapter 1 - Usage pattern & App perception - Content | My voice and informers' voices | Audio recording |
 | 02:30 - 2:51 | Chapter 2 - Algorithm awareness - Intro | My voice | Audio recording |
-| 02:51 - 4:10 | Chapter 2 - Algorithm awareness - Content | My voice | Audio recording |
-| 04:10 - 4:25 | Chapter 3 - Shazam's influence whether good or bad - Intro | My voice | Audio recording |
-
-### Time table 2
+| 02:51 - 4:10 | Chapter 2 - Algorithm awareness - Content | My voice and informers' voices | Audio recording |
+| 04:10 - 4:25 | Chapter 3 - Shazam's influence - Intro | My voice | Audio recording |
+| 04:25 - 5:43 | Chapter 3 - Shazam's influence - Content | My voice and informers' voices | Audio recording |
+| 05:43 - 6:21 | Conclusion | My voice | Audio recording |
+| 06:21 - 6:35 | Ending | Sound opening | Audio jingle |
