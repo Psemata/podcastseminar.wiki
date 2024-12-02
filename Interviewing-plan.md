@@ -46,7 +46,7 @@ This subject focus around how Shazam algorithm works and how the users perceive 
 
 ##### Example of questions
 
-| What do I want to know | Type | Category | | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
+| What do I want to know | Type | Category | What kind of material/people/photo will allow me to answer this question ? Where to go ? |
 | -------- | ------- | ------- | ------- |
 | Are you aware of how Shazam’s algorithm works? Do you think knowing more would affect how you use it? | Algorithm Awareness | Functionality | |
 | Do you think about how Shazam’s algorithm works? Does its “mystery” make the app more intriguing or frustrating? | Mystery of Algorithm | Functionality | |
