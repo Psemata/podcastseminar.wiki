@@ -21,11 +21,17 @@ Hey there! I’m Bruno Costa, and I’ll be your host for this podcast all about
 
 #### Start
 
+Here, we’re diving into how people see and use Shazam—their habits, perceptions, and feelings about the app. Is it just a handy tool or an everyday essential? Does it feel like magic, or do they have a grasp on how it really works?
+
 #### End
+
+To wrap up the first chapter, it’s clear that everyone has their own way of using Shazam. Some rely on it frequently, while others treat it more like a musical bookmark they often forget about. No one hesitated to use it in public—it’s widely accepted as a normal tool. That said, when the app didn’t deliver, its occasional misses sparked a bit of frustration.
 
 ### Chapter 2
 
 #### Start
+
+
 
 #### End
 
