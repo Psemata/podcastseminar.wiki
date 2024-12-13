@@ -29,7 +29,7 @@ To wrap up the first chapter, it’s clear that everyone has their own way of us
 
 ### Chapter 2
 
-#### Start
+#### Start
 
 In this second and final chapter, we’re diving into how the participants view and understand Shazam’s algorithm. We’ll explore how its success rate shifts depending on the context and what happens when it falls short. Plus, we’ll tackle an intriguing question: when lesser-known tracks slip through the cracks, could that be seen as a form of discrimination? Let’s unpack it all!
 
