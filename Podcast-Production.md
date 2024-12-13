@@ -35,6 +35,8 @@ In this second and final chapter, we’re diving into how the participants view 
 
 #### End
 
-### Conclusion
+To wrap up this chapter and the podcast, we’ve seen how people interact with Shazam—not just as a music tool but as a cultural filter. Its successes, failures, and the tracks it misses reveal how it shapes our connection to music.  
 
-After conducting these interviews, I can tell that some people use Shazam without much care.
+As discussed in *Computing Taste* by Nick Seaver, tools like Shazam don’t just reflect our musical preferences—they actively shape them, reinforcing cultural hierarchies through their algorithms. Similarly, *Beyond Popular Music* highlights how apps like Shazam act as cultural mediators, influencing access to diverse repertoires based on their databases.  
+
+Shazam shows us the fine line between automation and human influence, and between diversity and standardization in music. Thanks for listening, and see you next time!
