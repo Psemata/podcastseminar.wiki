@@ -17,7 +17,7 @@
 
 Hey there! I’m Bruno Costa, and I’ll be your host for this podcast all about Shazam and its algorithm. Shazam, the world-famous music recognition app, has become a go-to for countless users. In this episode, I’ll share insights from interviews with people about their thoughts on the app and how its algorithm works. Let’s dive in!
 
-### Chapter 1
+### Chapter 1
 
 #### Start
 
