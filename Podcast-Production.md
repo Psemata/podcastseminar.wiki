@@ -72,3 +72,9 @@ Maybe, yeah. I’m not certain, but maybe. It doesn’t really affect me because
 For example, do you think there could be artists who are completely overlooked? Like if their music is very new or not well-known, and since Shazam doesn’t really know them, it can’t find their songs?  
 
 Maybe, yes. I wouldn’t really know for sure.
+
+### 4th Clip
+
+But don’t you think that, as a result, some songs don’t get the recognition they deserve? For instance, if you search for a specific song you really want to find but it’s not well-known, and the result is a completely different song that *is* well-known.  
+
+Exactly, that’s it. Yes, sometimes it suggests another song—this is true, and I don’t like it when it does that. You’re like, “But that’s not it.” For example, I might be searching for a song from a Korean drama, and the result is a song in a completely different language.  
