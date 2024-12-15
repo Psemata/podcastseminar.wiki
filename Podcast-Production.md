@@ -40,3 +40,13 @@ To wrap up this chapter and the podcast, we’ve seen how people interact with S
 As discussed in *Computing Taste* by Nick Seaver, tools like Shazam don’t just reflect our musical preferences—they actively shape them, reinforcing cultural hierarchies through their algorithms. Similarly, *Beyond Popular Music* highlights how apps like Shazam act as cultural mediators, influencing access to diverse repertoires based on their databases.  
 
 Shazam shows us the fine line between automation and human influence, and between diversity and standardization in music. Thanks for listening, and see you next time!
+
+## Translation
+
+### 1st Clip
+
+The first topic is about how you use the application and, for instance, how many times you use it on average per week. Or how do you perceive the usefulness of the application? How do you think it actually works?  
+
+Well, it doesn’t always work. But often, in India, we managed to find songs. Just by getting closer to a TV and then bringing the phone near it, we could identify songs. Sometimes I’m in front of my screen, and no matter how hard I try, it doesn’t work. It says “Result not recognized” because maybe the songs are less musical. The music from *Dune* was impossible to find at first, and then all of a sudden, it worked. Maybe it was because of the voice-free sections. But really, it’s just: either it works, or it doesn’t!
+
+### 2nd Clip
