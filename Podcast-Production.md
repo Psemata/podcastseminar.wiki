@@ -48,4 +48,5 @@ Nicolas told me to change some details :
 - [x] Edit some details, bug noises, sound in general
 - [x] Add jingles
 - [x] Upgrade the end, not cut short
+- [x] Create the presentation
 - [ ] Turn back to full french
