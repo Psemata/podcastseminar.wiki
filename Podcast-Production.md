@@ -15,31 +15,31 @@
 
 ### Introduction
 
-Hey there! I’m Bruno Costa, and I’ll be your host for this podcast all about Shazam and its algorithm. Shazam, the world-famous music recognition app, has become a go-to for countless users. In this episode, I’ll share insights from interviews with people about their thoughts on the app and how its algorithm works. Let’s dive in!
+Salut ! Je suis Bruno Costa, et je serai votre hôte pour ce podcast entièrement dédié à Shazam et à son algorithme. Shazam, la célèbre application de reconnaissance musicale, est devenue incontournable pour des millions d'utilisateurs. Dans cet épisode, je partagerai des idées issues d'entretiens avec des personnes sur leur avis concernant l'application et sur le fonctionnement de son algorithme. Allons-y !
 
 ### Chapter 1
 
 #### Start
 
-Here, we’re diving into how people see and use Shazam—their habits, perceptions, and feelings about the app. Is it just a handy tool or an everyday essential? Does it feel like magic, or do they have a grasp on how it really works?
+Ici, nous explorons comment les gens perçoivent et utilisent Shazam : leurs habitudes, leurs impressions et leurs sentiments vis-à-vis de l’application. Est-ce juste un outil pratique ou un indispensable du quotidien ? Cela ressemble-t-il à de la magie, ou ont-ils une idée de son véritable fonctionnement ?
 
 #### End
 
-To wrap up the first chapter, it’s clear that everyone has their own way of using Shazam. Some rely on it frequently, while others treat it more like a musical bookmark they often forget about. No one hesitated to use it in public—it’s widely accepted as a normal tool. That said, when the app didn’t deliver, its occasional misses sparked a bit of frustration.
+Pour conclure ce premier chapitre, il est clair que chacun a sa propre façon d’utiliser Shazam. Certains l’utilisent fréquemment, tandis que d’autres le considèrent comme un marque-page musical qu’ils oublient souvent. Personne n’a hésité à l’utiliser en public — l’application est largement acceptée comme un outil banal. Cela dit, lorsqu’elle ne donne pas les résultats attendus, ses ratés occasionnels suscitent une certaine frustration.
 
 ### Chapter 2
 
 #### Start
 
-In this second and final chapter, we’re diving into how the participants view and understand Shazam’s algorithm. We’ll explore how its success rate shifts depending on the context and what happens when it falls short. Plus, we’ll tackle an intriguing question: when lesser-known tracks slip through the cracks, could that be seen as a form of discrimination? Let’s unpack it all!
+Dans ce deuxième et dernier chapitre, nous allons plonger dans la manière dont les participants perçoivent et comprennent l’algorithme de Shazam. Nous explorerons comment son taux de réussite varie en fonction du contexte et ce qui se passe lorsqu’il échoue. En plus, nous aborderons une question intrigante : lorsque des morceaux moins connus passent à travers les mailles du filet, cela pourrait-il être perçu comme une forme de discrimination ? Décryptons tout cela ensemble !
 
 #### End
 
-To wrap up this chapter and the podcast, we’ve seen how people interact with Shazam—not just as a music tool but as a cultural filter. Its successes, failures, and the tracks it misses reveal how it shapes our connection to music.  
+Pour conclure ce chapitre et le podcast, nous avons vu comment les gens interagissent avec Shazam, non seulement comme un outil musical, mais aussi comme un filtre culturel. Ses réussites, ses échecs et les morceaux qu’il manque révèlent comment il façonne notre relation à la musique.  
 
-As discussed in *Computing Taste* by Nick Seaver, tools like Shazam don’t just reflect our musical preferences—they actively shape them, reinforcing cultural hierarchies through their algorithms. Similarly, *Beyond Popular Music* highlights how apps like Shazam act as cultural mediators, influencing access to diverse repertoires based on their databases.  
+Comme le discute Nick Seaver dans *Computing Taste*, des outils comme Shazam ne se contentent pas de refléter nos préférences musicales : ils les modèlent activement, en renforçant les hiérarchies culturelles à travers leurs algorithmes. De même, *Beyond Popular Music* met en lumière le rôle des applications comme Shazam en tant que médiateurs culturels, influençant l’accès à des répertoires divers en fonction de leurs bases de données.  
 
-Shazam shows us the fine line between automation and human influence, and between diversity and standardization in music. Thanks for listening, and see you next time!
+Shazam illustre à quel point la frontière est ténue entre l’automatisation et l’influence humaine, mais aussi entre la richesse de la diversité musicale et les tendances à la standardisation. En fin de compte, cette application nous invite à réfléchir à notre propre rapport à la musique et à la manière dont nos choix sont façonnés par des outils numériques. Merci de votre écoute, et je vous dis à la semaine prochaine pour un nouvel épisode de SuperNova où nous discuterons des machines à voyager dans le temps.
 
 ## Feedback
 
@@ -48,3 +48,4 @@ Nicolas told me to change some details :
 - [ ] Edit some details, bug noises, sound in general
 - [ ] Add jingles
 - [ ] Turn back to full french
+- [ ] Upgrade the end, not cut short
