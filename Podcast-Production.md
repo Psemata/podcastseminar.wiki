@@ -49,4 +49,3 @@ Nicolas told me to change some details :
 - [x] Add jingles
 - [x] Upgrade the end, not cut short
 - [ ] Turn back to full french
-- [ ] Create the presentation
