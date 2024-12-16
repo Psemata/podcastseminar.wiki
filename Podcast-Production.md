@@ -45,6 +45,6 @@ Shazam shows us the fine line between automation and human influence, and betwee
 
 Nicolas told me to change some details :
 
-[ ] Edit some details, bug noises, sound in general
-[ ] Add jingles
-[ ] Turn back to full french
+- [ ] Edit some details, bug noises, sound in general
+- [ ] Add jingles
+- [ ] Turn back to full french
