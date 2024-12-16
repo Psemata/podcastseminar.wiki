@@ -45,7 +45,7 @@ Shazam illustre à quel point la frontière est ténue entre l’automatisation 
 
 Nicolas told me to change some details :
 
-- [ ] Edit some details, bug noises, sound in general
+- [x] Edit some details, bug noises, sound in general
 - [ ] Add jingles
 - [ ] Turn back to full french
 - [ ] Upgrade the end, not cut short
